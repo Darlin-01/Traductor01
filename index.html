@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traductor 01</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌐 Traductor 01</h1>
+            <p>TRADUCTOR IMPULSADO POR API EN TIEMPO REAL</p>
+        </div>
+        
+        <div class="translator-container">
+            <div class="language-selectors">
+                <div class="language-selector">
+                    <select id="sourceLanguage">
+                        <option value="es">🇪🇸 Español</option>
+                        <option value="en">🇺🇸 Inglés</option>
+                        <option value="de">🇩🇪 Alemán</option>
+                        <option value="zh">🇨🇳 Chino</option>
+                        <option value="ru">🇷🇺 Ruso</option>
+                        <option value="ja">🇯🇵 Japonés</option>
+                        <option value="pt">🇧🇷 Brasileño</option>
+                        <option value="it">🇮🇹 Italiano</option>
+                        <option value="fr">🇫🇷 Francés</option>
+                    </select>
+                </div>
+                
+                <button class="swap-button" id="swapButton" title="Intercambiar idiomas">⇄</button>
+                
+                <div class="language-selector">
+                    <select id="targetLanguage">
+                        <option value="en">🇺🇸 Inglés</option>
+                        <option value="es">🇪🇸 Español</option>
+                        <option value="de">🇩🇪 Alemán</option>
+                        <option value="zh">🇨🇳 Chino</option>
+                        <option value="ru">🇷🇺 Ruso</option>
+                        <option value="ja">🇯🇵 Japonés</option>
+                        <option value="pt">🇧🇷 Brasileño</option>
+                        <option value="it">🇮🇹 Italiano</option>
+                        <option value="fr">🇫🇷 Francés</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="loading" id="loadingMessage">
+                🔄 Traduciendo...
+            </div>
+            
+            <div class="error-message" id="errorMessage">
+                ❌ Error en la traducción. Por favor, inténtalo de nuevo.
+            </div>
+
+            <div class="translation-area">
+                <div class="text-container">
+                    <label for="sourceText">Texto a traducir:</label>
+                    <textarea 
+                        id="sourceText" 
+                        placeholder="Escribe aquí el texto que deseas traducir..."
+                        maxlength="5000"
+                    ></textarea>
+                    <div class="char-counter" id="charCounter">0/5000</div>
+                    <button class="clear-button" id="clearSource">Borrar Mensaje</button>
+                </div>
+                
+                <div class="text-container">
+                    <label for="translatedText">Traducción:</label>
+                    <textarea 
+                        id="translatedText" 
+                        class="translation-output"
+                        readonly
+                        placeholder="La traducción aparecerá aquí..."
+                    ></textarea>
+                    <button class="clear-button" id="clearTarget">Borar Mensaje</button>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-text">Traducción en tiempo real</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌍</div>
+                    <div class="feature-text">9 idiomas disponibles</div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-text">DARLIN 01</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
